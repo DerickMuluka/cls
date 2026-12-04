@@ -1,0 +1,24 @@
+.report-sheet { background:#fff; padding:2rem; border:1px solid #e2e8f0; border-radius:12px; box-shadow:0 4px 16px rgba(15,23,42,.06); max-width:1100px; margin:0 auto; }
+.report-head { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1.5rem; padding-bottom:1rem; border-bottom:2px solid #0f766e; margin-bottom:1.5rem; }
+.report-head h2 { font-family:'Playfair Display',serif; font-size:1.5rem; color:#0f172a; margin-bottom:.25rem; }
+.report-head p { font-size:.85rem; color:#64748b; }
+.report-meta p { margin:.25rem 0; font-size:.88rem; }
+.report-meta strong { color:#0f172a; margin-right:.35rem; }
+.report-course { margin-bottom:1.75rem; }
+.report-course h3 { font-size:1.05rem; color:#0f766e; margin-bottom:.6rem; }
+.report-table { width:100%; border-collapse:collapse; font-size:.85rem; }
+.report-table th, .report-table td { padding:.55rem .65rem; border:1px solid #e2e8f0; text-align:left; }
+.report-table th { background:#f8fafc; font-size:.75rem; text-transform:uppercase; letter-spacing:.05em; color:#64748b; }
+.report-table tr:nth-child(even) td { background:#fafbfc; }
+.report-foot { margin-top:1rem; padding-top:1rem; border-top:1px solid #e2e8f0; font-size:.8rem; color:#64748b; }
+@media (max-width: 640px) {
+  .report-sheet { padding:1rem; }
+  .report-head { flex-direction:column; }
+  .report-table { font-size:.75rem; }
+  .report-table th, .report-table td { padding:.35rem .4rem; }
+}
+@media print {
+  .dash-sidebar, .dash-header button, .dash-header .btn, .site-header, .site-footer { display:none !important; }
+  .dash-layout { grid-template-columns: 1fr !important; }
+  .report-sheet { box-shadow:none; border:none; }
+}
