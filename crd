@@ -1,0 +1,9 @@
+Log in as admin:
+
+URL: http://localhost/coast-digital-learning-centre/login.php
+
+Email: admin@coastlearning.ac.ke
+
+Password: Admin@2025
+
+8. admin/enrollment-approve.php — keep this file (still used for pending records)
