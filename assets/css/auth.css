@@ -1,0 +1,40 @@
+/* =========================================================
+   Coast Digital Learning Centre - Authentication Pages
+   ========================================================= */
+.auth-body { background: var(--light); min-height: 100vh; }
+.auth-wrapper { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
+.auth-visual {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff; display: flex; align-items: center; justify-content: center; padding: 3rem;
+}
+.auth-visual-content { max-width: 420px; }
+.brand-mark.big { width: 64px; height: 64px; font-size: 1.1rem; margin-bottom: 1.5rem; }
+.auth-visual h1 { color: #fff; font-size: 2.4rem; margin-bottom: 1rem; }
+.auth-visual p { opacity: 0.9; margin-bottom: 2rem; }
+.auth-features { list-style: none; }
+.auth-features li { padding: 0.5rem 0 0.5rem 1.75rem; position: relative; opacity: 0.95; font-size: 0.95rem; }
+.auth-features li::before {
+  content: ''; position: absolute; left: 0; top: 0.8rem;
+  width: 14px; height: 8px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg);
+}
+.auth-form-panel { display: flex; align-items: center; justify-content: center; padding: 2rem; background: #fff; overflow-y: auto; }
+.auth-form-inner { width: 100%; max-width: 420px; }
+.auth-back { display: inline-block; font-size: 0.85rem; color: var(--muted); margin-bottom: 1.5rem; }
+.auth-form-inner h2 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+.auth-subtitle { color: var(--muted); margin-bottom: 1.75rem; font-size: 0.92rem; }
+.auth-switch { text-align: center; margin-top: 1.25rem; font-size: 0.88rem; color: var(--muted); }
+.auth-switch a { font-weight: 600; }
+
+.password-wrap { position: relative; }
+.password-wrap input { padding-right: 3rem; }
+.toggle-password {
+  position: absolute; right: 0.4rem; top: 50%; transform: translateY(-50%);
+  background: none; border: none; cursor: pointer; padding: 0.5rem; color: var(--muted);
+  border-radius: 6px; display: grid; place-items: center;
+}
+.toggle-password:hover { color: var(--primary); background: #f1f5f9; }
+
+@media (max-width: 900px) {
+  .auth-wrapper { grid-template-columns: 1fr; }
+  .auth-visual { display: none; }
+}
